@@ -20,7 +20,4 @@ jobs:
           max_post_count: 5
           readme_path: README.md
           comment_tag_name: BLOG-POST-LIST
-          template: >-
-            <a href="$url">
-              <img src="https://img.shields.io/badge/$newline_title-0075ca?style=for-the-badge&logo=google-chrome&logoColor=white" alt="$title"/>
-            </a>&nbsp;
+          template: "- [$title]($url)$newline"
