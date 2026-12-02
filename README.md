@@ -109,8 +109,26 @@ I build agentic AI systems that hold up in production: grounded, measured, guard
 
 ---
 
+<!-- Featured repo -->
+<h2 align="center">⭐ Featured</h2>
+
+<div align="center">
+  <h3>🛡️ langgraph-grounded-qa</h3>
+  <p>A docs Q&amp;A agent in <strong>LangGraph</strong> that answers only from your documents and checks itself before it answers: RAG with citations, a guardrail node that retries with feedback or flags the run, PII masking before the model, evaluation on every run and per-node token audits. Any model via LiteLLM.</p>
+  <p>The runnable companion to my post <a href="https://www.oshoupadhyay.in/blog/how-we-cut-llm-hallucination-by-90-without-changing-the-model">How We Cut LLM Hallucination by ~90% Without Changing the Model</a>.</p>
+  <a href="https://github.com/oshoup521/langgraph-grounded-qa">
+    <img src="https://img.shields.io/badge/View%20repo-langgraph--grounded--qa-181717?style=for-the-badge&logo=github&logoColor=white" alt="langgraph-grounded-qa on GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/oshoup521/langgraph-grounded-qa/actions/workflows/ci.yml">
+    <img src="https://github.com/oshoup521/langgraph-grounded-qa/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+  </a>
+</div>
+
+<br/>
+
 <!-- Chatminds Spotlight -->
-<h2 align="center">⭐ Featured — Chatminds</h2>
+<h3 align="center">🏆 Chatminds</h3>
 
 <div align="center">
   <p><strong>Chatminds</strong> — an agentic RAG chatbot builder for MSMEs that answers from each business's own documents, with no code needed to set it up. Selected by Google India for the Gemini API Developer Competition.</p>
