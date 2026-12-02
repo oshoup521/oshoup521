@@ -366,11 +366,12 @@ I build agentic AI systems that hold up in production: grounded, measured, guard
 <!-- Blog Posts -->
 <h2 align="center">📝 Latest Blog Posts</h2>
 
-<!-- BLOG-POST-LIST:START -->- [How We Cut LLM Hallucination by ~90% Without Changing the Model](https://fearfreecode.wordpress.com/2026/12/01/how-we-cut-llm-hallucination-by-90-without-changing-the-model/)
-- [WHY everyone is talking about MCP?](https://fearfreecode.wordpress.com/2025/04/05/why-everyone-is-talking-about-mcp/)
-- [Merge Two Sorted Lists](https://fearfreecode.wordpress.com/2023/02/03/merge-two-sorted-lists/)
-- [Find Pivot Index](https://fearfreecode.wordpress.com/2023/01/30/find-pivot-index/)
-- [SDM In Coders Life](https://fearfreecode.wordpress.com/2023/01/20/sdm-in-coders-life/)
+<!-- BLOG-POST-LIST:START -->
+- [How We Cut LLM Hallucination by ~90% Without Changing the Model](https://www.oshoupadhyay.in/blog/how-we-cut-llm-hallucination-by-90-without-changing-the-model)
+- [WHY everyone is talking about MCP?](https://www.oshoupadhyay.in/blog/why-everyone-is-talking-about-mcp)
+- [Merge Two Sorted Lists](https://www.oshoupadhyay.in/blog/merge-two-sorted-lists)
+- [Find Pivot Index](https://www.oshoupadhyay.in/blog/find-pivot-index)
+- [SDM In Coders Life](https://www.oshoupadhyay.in/blog/sdm-in-coders-life)
 <!-- BLOG-POST-LIST:END -->
 
 ---

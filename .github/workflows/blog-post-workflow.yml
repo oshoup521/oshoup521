@@ -16,7 +16,7 @@ jobs:
       - name: Pull in Blog Posts
         uses: gautamkrishnar/blog-post-workflow@master
         with:
-          feed_list: "https://fearfreecode.wordpress.com/feed"
+          feed_list: "https://www.oshoupadhyay.in/blog/coding/rss.xml"
           max_post_count: 5
           readme_path: README.md
           comment_tag_name: BLOG-POST-LIST
