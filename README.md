@@ -384,8 +384,7 @@ I build agentic AI systems that hold up in production: grounded, measured, guard
 <!-- Blog Posts -->
 <h2 align="center">📝 Latest Blog Posts</h2>
 
-<!-- BLOG-POST-LIST:START -->
-- [How We Cut LLM Hallucination by ~90% Without Changing the Model](https://www.oshoupadhyay.in/blog/how-we-cut-llm-hallucination-by-90-without-changing-the-model)
+<!-- BLOG-POST-LIST:START -->- [How We Cut LLM Hallucination by ~90% Without Changing the Model](https://www.oshoupadhyay.in/blog/how-we-cut-llm-hallucination-by-90-without-changing-the-model)
 - [WHY everyone is talking about MCP?](https://www.oshoupadhyay.in/blog/why-everyone-is-talking-about-mcp)
 - [Merge Two Sorted Lists](https://www.oshoupadhyay.in/blog/merge-two-sorted-lists)
 - [Find Pivot Index](https://www.oshoupadhyay.in/blog/find-pivot-index)
